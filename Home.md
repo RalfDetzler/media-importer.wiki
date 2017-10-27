@@ -1,0 +1,2 @@
+Welcome to the media-importer wiki!
+Media-importer provides an easy import of new photos and videos from smartphone, connected via USB. You right click on the DCIM folder in Windows Explorer and select the Context Menu Entry "**Import Media**". Media-Importer then starts the PowerShell script "media-importer.ps1" with the name of the folder. Media-importer then scans all files of the smartphone folder recursively, builds a target filename. The target filename shows into the Windows Photo Library of the user 
